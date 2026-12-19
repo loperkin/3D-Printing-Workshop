@@ -91,7 +91,7 @@ I'm continuing to refine the design and evaluate ways to improve temperature acc
 
 The Decora repository is the home for that version's firmware, PCB design, printable components, and related documentation.
 
-**Development note:** The Decora design is an evolving project. Check its repository for the current revision and known limitations before building it.
+**Decora builds and orders are on hold.** Wait for the revised design to pass temperature testing. [Read the current design notes](https://pipbuilds.com/projects/decora-sensor/).
 
 ---
 
