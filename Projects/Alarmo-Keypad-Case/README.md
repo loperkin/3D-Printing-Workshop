@@ -54,6 +54,8 @@ Moving from loose wiring to a custom PCB made it possible to build a more organi
 
 ## ⚙️ My Printing Equipment
 
+> Some product links below are affiliate links. I may earn a commission from qualifying purchases at no additional cost to you.
+
 | Equipment | Product |
 |---|---|
 | Printer | [Bambu Lab A1](https://geni.us/2uwo9G) |
@@ -149,4 +151,6 @@ Original printable designs are covered by the licensing terms in the main projec
 
 Review the [Alarmo Keypad repository](https://github.com/loperkin/another-esphome-alarmo-keypad) before modifying or redistributing its files.
 
-For general licensing information about
+For the workshop’s general licensing information, see the [workshop license](../../LICENSE.md).
+
+[Back to the workshop](../../README.md)
