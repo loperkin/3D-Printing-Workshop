@@ -4,7 +4,7 @@
 
 **Learn it. Build it. Put it into practice.**
 
-Welcome to my 3D Printing Workshop!
+Welcome to my 3D Printing Workshop! [See the projects on PIP Builds](https://pipbuilds.com/projects/3d-printing/).
 
 I'm Lee Perkins, an IT professional, maker, DIYer, and lifelong tinkerer.
 
@@ -85,7 +85,7 @@ These projects combine mmWave presence detection, ambient light, temperature, an
 
 They include the original MultiSensor and the newer Decora-style wall-mounted version.
 
-The Decora design is still evolving, including work on temperature measurement accuracy.
+Please wait to build or order the Decora version while I check the revised temperature sensor placement. The original MultiSensor uses a different enclosure.
 
 **[View MultiSensor Enclosure Projects](Projects/MultiSensor-Enclosures/README.md)**
 

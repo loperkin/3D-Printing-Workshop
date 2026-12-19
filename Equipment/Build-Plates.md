@@ -22,6 +22,8 @@ The CryoGrip Pro Glacier has helped me achieve more consistent adhesion without 
 
 ### My Setup
 
+> Some product links below are affiliate links. I may earn a commission from qualifying purchases at no additional cost to you.
+
 - **Printer:** [Bambu Lab A1](https://geni.us/2uwo9G)
 - **Build Plate:** [BIQU CryoGrip Pro Glacier](https://geni.us/ubKy1)
 - **Primary Material:** [Bambu Lab PETG Basic](https://geni.us/4HC3cQ)
@@ -48,6 +50,9 @@ I primarily use this plate for:
 
 I'll update this section as I experiment with additional materials and settings.
 
-### Where to Buy
+### What to check before buying
 
-**[BIQU CryoGrip Pro Glacier — Compare Prices](https://
+Check that the plate fits your printer and works with the filament you plan to use. The exact plate I use is linked under [My Setup](#my-setup).
+
+[Back to the workshop](../README.md)
+
